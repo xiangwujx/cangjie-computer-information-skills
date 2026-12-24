@@ -45,7 +45,7 @@
 | 026 | 詹姆斯·库罗斯、基思·罗斯《计算机网络：自顶向下方法》 | 已蒸馏 8 张 | `books/p026-jisuanjiwangluozidingxiangxiafangfa/` |
 | 027 | 诺姆·乔姆斯基《三种描述语言的模型》 | 已蒸馏 8 张 | `books/p027-sanzhongmiaoshuyuyandemoxing/` |
 | 028 | 阿尔弗雷德·艾霍等《编译原理》 | 已蒸馏 8 张 | `books/p028-bianyiyuanli/` |
-| 029 | 马丁·克莱普曼《数据密集型应用系统设计》 | 待蒸馏 | `books/p029-shujumijixingyingyongxitongsheji/` |
+| 029 | 马丁·克莱普曼《数据密集型应用系统设计》 | 已蒸馏 8 张 | `books/p029-shujumijixingyingyongxitongsheji/` |
 | 030 | 马丁·坎贝尔-凯利《计算机简史》 | 待蒸馏 | `books/p030-jisuanjijianshi/` |
 | 031 | 马文·明斯基《心智社会》 | 待蒸馏 | `books/p031-xinzhishehui/` |
 | 032 | 马文·明斯基《情感机器》 | 待蒸馏 | `books/p032-qingganjiqi/` |
