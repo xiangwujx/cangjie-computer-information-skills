@@ -23,8 +23,8 @@
 | 004 | 伊恩·古德费洛等《深度学习》 | 已蒸馏 8 张 | `books/p004-shenduxuexi/` |
 | 005 | 伊恩·萨默维尔《软件工程》 | 已蒸馏 8 张 | `books/p005-ruanjiangongcheng/` |
 | 006 | 克里斯托弗·M.毕晓普、休·毕晓普《深度学习：基础与概念》 | 已蒸馏 8 张 | `books/p006-shenduxuexijichuyugainian/` |
-| 007 | 兰德尔·布莱恩特、戴维·奥哈拉伦《深入理解计算机系统》 | 待蒸馏 | `books/p007-shenrulijiejisuanjixitong/` |
-| 008 | 哈罗德·艾布尔森等《计算机程序的构造和解释》 | 待蒸馏 | `books/p008-jisuanjichengxudegouzaohejieshi/` |
+| 007 | 兰德尔·布莱恩特、戴维·奥哈拉伦《深入理解计算机系统》 | 已蒸馏 8 张 | `books/p007-shenrulijiejisuanjixitong/` |
+| 008 | 哈罗德·艾布尔森等《计算机程序的构造和解释》 | 已蒸馏 8 张 | `books/p008-jisuanjichengxudegouzaohejieshi/` |
 | 009 | 埃里希·伽马等《设计模式：可复用面向对象软件的基础》 | 待蒸馏 | `books/p009-shejimoshikefuyongmianxiangduixiangruanjiandejichu/` |
 | 010 | 安德鲁·塔嫩鲍姆、赫伯特·博斯《现代操作系统》 | 待蒸馏 | `books/p010-xiandaicaozuoxitong/` |
 | 011 | 安德鲁·塔嫩鲍姆、马尔滕·范·斯蒂恩《分布式系统：原理与范式》 | 待蒸馏 | `books/p011-fenbushixitongyuanliyufanshi/` |
