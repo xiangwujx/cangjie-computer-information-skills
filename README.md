@@ -41,8 +41,8 @@
 | 022 | 理查德·萨顿、安德鲁·巴托《强化学习导论（第2版）》 | 已蒸馏 8 张 | `books/p022-qianghuaxuexidaolundi2ban/` |
 | 023 | 约翰·轩尼诗、戴维·帕特森《计算机体系结构：量化研究方法》 | 已蒸馏 8 张 | `books/p023-jisuanjitixijiegoulianghuayanjiufangfa/` |
 | 024 | 艾伦·麦席森·图灵《计算机器与智能》 | 已蒸馏 8 张 | `books/p024-jisuanjiqiyuzhineng/` |
-| 025 | 艾伦·麦席森·图灵《论可计算数》 | 待蒸馏 | `books/p025-lunkejisuanshu/` |
-| 026 | 詹姆斯·库罗斯、基思·罗斯《计算机网络：自顶向下方法》 | 待蒸馏 | `books/p026-jisuanjiwangluozidingxiangxiafangfa/` |
+| 025 | 艾伦·麦席森·图灵《论可计算数》 | 已蒸馏 8 张 | `books/p025-lunkejisuanshu/` |
+| 026 | 詹姆斯·库罗斯、基思·罗斯《计算机网络：自顶向下方法》 | 已蒸馏 8 张 | `books/p026-jisuanjiwangluozidingxiangxiafangfa/` |
 | 027 | 诺姆·乔姆斯基《三种描述语言的模型》 | 待蒸馏 | `books/p027-sanzhongmiaoshuyuyandemoxing/` |
 | 028 | 阿尔弗雷德·艾霍等《编译原理》 | 待蒸馏 | `books/p028-bianyiyuanli/` |
 | 029 | 马丁·克莱普曼《数据密集型应用系统设计》 | 待蒸馏 | `books/p029-shujumijixingyingyongxitongsheji/` |
