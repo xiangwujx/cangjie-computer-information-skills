@@ -58,8 +58,8 @@
 |---|---|---|---|
 | 033 | 克劳德·艾尔伍德·香农《通信的数学理论》 | 已蒸馏 8 张 | `books/p033-tongxindeshuxuelilun/` |
 | 034 | 克里斯托弗·曼宁、普拉巴卡尔·拉加万、辛里奇·许策《信息检索导论》 | 待蒸馏 | `books/p034-xinxijiansuodaolun/` |
-| 035 | 克里斯托弗·毕晓普《模式识别与机器学习》 | 待蒸馏 | `books/p035-moshishibieyujiqixuexi/` |
-| 036 | 内特·西尔弗《信号与噪声》 | 待蒸馏 | `books/p036-xinhaoyuzaosheng/` |
+| 035 | 克里斯托弗·毕晓普《模式识别与机器学习》 | 已蒸馏 8 张 | `books/p035-moshishibieyujiqixuexi/` |
+| 036 | 内特·西尔弗《信号与噪声》 | 已蒸馏 8 张 | `books/p036-xinhaoyuzaosheng/` |
 | 037 | 卢西亚诺·弗洛里迪《信息：非常简短的介绍》 | 待蒸馏 | `books/p037-xinxifeichangjianduandejieshao/` |
 | 038 | 哈里·奈奎斯特《再生理论》 | 待蒸馏 | `books/p038-zaishenglilun/` |
 | 039 | 戴维·麦凯《信息论、推理与学习算法》 | 待蒸馏 | `books/p039-xinxiluntuiliyuxuexisuanfa/` |
