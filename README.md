@@ -19,8 +19,8 @@
 |---|---|---|---|
 | 001 | 乔恩·克莱因伯格、埃娃·塔多斯《算法设计》 | 已蒸馏 8 张 | `books/p001-suanfasheji/` |
 | 002 | 亚伯拉罕·西尔伯沙茨等《操作系统概念》 | 已蒸馏 8 张 | `books/p002-caozuoxitonggainian/` |
-| 003 | 亚伯拉罕·西尔伯沙茨等《数据库系统概念》 | 待蒸馏 | `books/p003-shujukuxitonggainian/` |
-| 004 | 伊恩·古德费洛等《深度学习》 | 待蒸馏 | `books/p004-shenduxuexi/` |
+| 003 | 亚伯拉罕·西尔伯沙茨等《数据库系统概念》 | 已蒸馏 8 张 | `books/p003-shujukuxitonggainian/` |
+| 004 | 伊恩·古德费洛等《深度学习》 | 已蒸馏 8 张 | `books/p004-shenduxuexi/` |
 | 005 | 伊恩·萨默维尔《软件工程》 | 待蒸馏 | `books/p005-ruanjiangongcheng/` |
 | 006 | 克里斯托弗·M.毕晓普、休·毕晓普《深度学习：基础与概念》 | 待蒸馏 | `books/p006-shenduxuexijichuyugainian/` |
 | 007 | 兰德尔·布莱恩特、戴维·奥哈拉伦《深入理解计算机系统》 | 待蒸馏 | `books/p007-shenrulijiejisuanjixitong/` |
