@@ -46,7 +46,7 @@
 | 027 | 诺姆·乔姆斯基《三种描述语言的模型》 | 已蒸馏 8 张 | `books/p027-sanzhongmiaoshuyuyandemoxing/` |
 | 028 | 阿尔弗雷德·艾霍等《编译原理》 | 已蒸馏 8 张 | `books/p028-bianyiyuanli/` |
 | 029 | 马丁·克莱普曼《数据密集型应用系统设计》 | 已蒸馏 8 张 | `books/p029-shujumijixingyingyongxitongsheji/` |
-| 030 | 马丁·坎贝尔-凯利《计算机简史》 | 待蒸馏 | `books/p030-jisuanjijianshi/` |
+| 030 | 马丁·坎贝尔-凯利《计算机简史》 | 已蒸馏 8 张 | `books/p030-jisuanjijianshi/` |
 | 031 | 马文·明斯基《心智社会》 | 已蒸馏 8 张 | `books/p031-xinzhishehui/` |
 | 032 | 马文·明斯基《情感机器》 | 已蒸馏 8 张 | `books/p032-qingganjiqi/` |
 
@@ -57,7 +57,7 @@
 | # | 书目 | 状态 | 目录 |
 |---|---|---|---|
 | 033 | 克劳德·艾尔伍德·香农《通信的数学理论》 | 已蒸馏 8 张 | `books/p033-tongxindeshuxuelilun/` |
-| 034 | 克里斯托弗·曼宁、普拉巴卡尔·拉加万、辛里奇·许策《信息检索导论》 | 待蒸馏 | `books/p034-xinxijiansuodaolun/` |
+| 034 | 克里斯托弗·曼宁、普拉巴卡尔·拉加万、辛里奇·许策《信息检索导论》 | 已蒸馏 8 张 | `books/p034-xinxijiansuodaolun/` |
 | 035 | 克里斯托弗·毕晓普《模式识别与机器学习》 | 已蒸馏 8 张 | `books/p035-moshishibieyujiqixuexi/` |
 | 036 | 内特·西尔弗《信号与噪声》 | 已蒸馏 8 张 | `books/p036-xinhaoyuzaosheng/` |
 | 037 | 卢西亚诺·弗洛里迪《信息：非常简短的介绍》 | 已蒸馏 8 张 | `books/p037-xinxifeichangjianduandejieshao/` |
@@ -69,7 +69,22 @@
 | 043 | 特雷弗·哈斯蒂、罗伯特·蒂布希拉尼、杰罗姆·弗里德曼《统计学习基础：数据挖掘、推断与预测》 | 已蒸馏 8 张 | `books/p043-tongjixuexijichushujuwajuetuiduanyuyuce/` |
 | 044 | 福斯特·普罗沃斯特、汤姆·福塞特《数据科学与商业决策》 | 已蒸馏 8 张 | `books/p044-shujukexueyushangyejuece/` |
 | 045 | 詹姆斯·格雷克《信息简史》 | 已蒸馏 8 张 | `books/p045-xinxijianshi/` |
-| 046 | 詹姆斯等《统计学习导论》 | 待蒸馏 | `books/p046-tongjixuexidaolun/` |
+| 046 | 詹姆斯等《统计学习导论》 | 已蒸馏 8 张 | `books/p046-tongjixuexidaolun/` |
 | 047 | 韩家炜、米歇琳·坎伯、杰安·佩《数据挖掘：概念与技术》 | 已蒸馏 8 张 | `books/p047-shujuwajuegainianyujishu/` |
 | 048 | 马克里达基斯 M 竞赛系列（文献群） | 已蒸馏 8 张 | `books/p048-makelidajisimjingsaixiliewenxianqun/` |
 
+
+---
+
+## 全库规模与收尾核对（2026-12-24）
+
+| 卷 | 册数 | 编号 | 卡片 |
+| --- | --- | --- | --- |
+| 计算机科学与软件工程卷 | 32 | p001–p032 | 256 |
+| 信息科学与数据科学卷 | 16 | p033–p048 | 128 |
+| 合计 | 48 | p001–p048 | 384 |
+
+- 每册 8 张卡（库规下限 7 张），共 384 张；`books/` 目录数 48、`tools/data/` 数据文件 48。
+- 根 README 两卷规模表 48 行状态列已全部回写为「已蒸馏 8 张」，无残留「待蒸馏」。
+- p030、p034、p046 三行因 label 与 data 不一致由 mkbook 漏写，已手工 Repair，此后新增卷沿用同一核对。
+- 本库为仓颉系列第十四库，独立成仓，不并入既有各库。
