@@ -47,8 +47,8 @@
 | 028 | 阿尔弗雷德·艾霍等《编译原理》 | 已蒸馏 8 张 | `books/p028-bianyiyuanli/` |
 | 029 | 马丁·克莱普曼《数据密集型应用系统设计》 | 已蒸馏 8 张 | `books/p029-shujumijixingyingyongxitongsheji/` |
 | 030 | 马丁·坎贝尔-凯利《计算机简史》 | 待蒸馏 | `books/p030-jisuanjijianshi/` |
-| 031 | 马文·明斯基《心智社会》 | 待蒸馏 | `books/p031-xinzhishehui/` |
-| 032 | 马文·明斯基《情感机器》 | 待蒸馏 | `books/p032-qingganjiqi/` |
+| 031 | 马文·明斯基《心智社会》 | 已蒸馏 8 张 | `books/p031-xinzhishehui/` |
+| 032 | 马文·明斯基《情感机器》 | 已蒸馏 8 张 | `books/p032-qingganjiqi/` |
 
 ## 信息科学与数据科学卷（16 册）
 
