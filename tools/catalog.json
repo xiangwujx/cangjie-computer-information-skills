@@ -1,0 +1,482 @@
+[
+ {
+  "idx": "p001",
+  "dir": "p001-suanfasheji",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "乔恩·克莱因伯格、埃娃·塔多斯《算法设计》",
+  "author": "乔恩·克莱因伯格、埃娃·塔多斯",
+  "title": "算法设计",
+  "src": "乔恩·克莱因伯格、埃娃·塔多斯《算法设计》FY.md"
+ },
+ {
+  "idx": "p002",
+  "dir": "p002-caozuoxitonggainian",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "亚伯拉罕·西尔伯沙茨等《操作系统概念》",
+  "author": "亚伯拉罕·西尔伯沙茨等",
+  "title": "操作系统概念",
+  "src": "亚伯拉罕·西尔伯沙茨等《操作系统概念》FY.md"
+ },
+ {
+  "idx": "p003",
+  "dir": "p003-shujukuxitonggainian",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "亚伯拉罕·西尔伯沙茨等《数据库系统概念》",
+  "author": "亚伯拉罕·西尔伯沙茨等",
+  "title": "数据库系统概念",
+  "src": "亚伯拉罕·西尔伯沙茨等《数据库系统概念》FY.md"
+ },
+ {
+  "idx": "p004",
+  "dir": "p004-shenduxuexi",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "伊恩·古德费洛等《深度学习》",
+  "author": "伊恩·古德费洛等",
+  "title": "深度学习",
+  "src": "伊恩·古德费洛等《深度学习》.md"
+ },
+ {
+  "idx": "p005",
+  "dir": "p005-ruanjiangongcheng",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "伊恩·萨默维尔《软件工程》",
+  "author": "伊恩·萨默维尔",
+  "title": "软件工程",
+  "src": "伊恩·萨默维尔《软件工程》FY.md"
+ },
+ {
+  "idx": "p006",
+  "dir": "p006-shenduxuexijichuyugainian",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "克里斯托弗·M.毕晓普、休·毕晓普《深度学习：基础与概念》",
+  "author": "克里斯托弗·M.毕晓普、休·毕晓普",
+  "title": "深度学习：基础与概念",
+  "src": "克里斯托弗·M.毕晓普、休·毕晓普《深度学习：基础与概念》.md"
+ },
+ {
+  "idx": "p007",
+  "dir": "p007-shenrulijiejisuanjixitong",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "兰德尔·布莱恩特、戴维·奥哈拉伦《深入理解计算机系统》",
+  "author": "兰德尔·布莱恩特、戴维·奥哈拉伦",
+  "title": "深入理解计算机系统",
+  "src": "兰德尔·布莱恩特、戴维·奥哈拉伦《深入理解计算机系统》FY.md"
+ },
+ {
+  "idx": "p008",
+  "dir": "p008-jisuanjichengxudegouzaohejieshi",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "哈罗德·艾布尔森等《计算机程序的构造和解释》",
+  "author": "哈罗德·艾布尔森等",
+  "title": "计算机程序的构造和解释",
+  "src": "哈罗德·艾布尔森等《计算机程序的构造和解释》SY.md"
+ },
+ {
+  "idx": "p009",
+  "dir": "p009-shejimoshikefuyongmianxiangduixiangruanjiandejichu",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "埃里希·伽马等《设计模式：可复用面向对象软件的基础》",
+  "author": "埃里希·伽马等",
+  "title": "设计模式：可复用面向对象软件的基础",
+  "src": "埃里希·伽马等《设计模式：可复用面向对象软件的基础》SY.md"
+ },
+ {
+  "idx": "p010",
+  "dir": "p010-xiandaicaozuoxitong",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "安德鲁·塔嫩鲍姆、赫伯特·博斯《现代操作系统》",
+  "author": "安德鲁·塔嫩鲍姆、赫伯特·博斯",
+  "title": "现代操作系统",
+  "src": "安德鲁·塔嫩鲍姆、赫伯特·博斯《现代操作系统》FY.md"
+ },
+ {
+  "idx": "p011",
+  "dir": "p011-fenbushixitongyuanliyufanshi",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "安德鲁·塔嫩鲍姆、马尔滕·范·斯蒂恩《分布式系统：原理与范式》",
+  "author": "安德鲁·塔嫩鲍姆、马尔滕·范·斯蒂恩",
+  "title": "分布式系统：原理与范式",
+  "src": "安德鲁·塔嫩鲍姆、马尔滕·范·斯蒂恩《分布式系统：原理与范式》FY.md"
+ },
+ {
+  "idx": "p012",
+  "dir": "p012-chaojizhineng",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "尼克·博斯特罗姆《超级智能》",
+  "author": "尼克·博斯特罗姆",
+  "title": "超级智能",
+  "src": "尼克·博斯特罗姆《超级智能》.md"
+ },
+ {
+  "idx": "p013",
+  "dir": "p013-cchengxushejiyuyan",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "布莱恩·克尼汉、丹尼斯·里奇《C程序设计语言》",
+  "author": "布莱恩·克尼汉、丹尼斯·里奇",
+  "title": "C程序设计语言",
+  "src": "布莱恩·克尼汉、丹尼斯·里奇《C程序设计语言》SY.md"
+ },
+ {
+  "idx": "p014",
+  "dir": "p014-alphagolunwen",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "戴密斯·哈萨比斯等《AlphaGo论文》",
+  "author": "戴密斯·哈萨比斯等",
+  "title": "AlphaGo论文",
+  "src": "戴密斯·哈萨比斯等《AlphaGo论文》SY.md"
+ },
+ {
+  "idx": "p015",
+  "dir": "p015-jisuanjizuchengyushejiyingjianruanjianjiekou",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "戴维·帕特森、约翰·轩尼诗《计算机组成与设计：硬件／软件接口》",
+  "author": "戴维·帕特森、约翰·轩尼诗",
+  "title": "计算机组成与设计：硬件／软件接口",
+  "src": "戴维·帕特森、约翰·轩尼诗《计算机组成与设计：硬件／软件接口》FY.md"
+ },
+ {
+  "idx": "p016",
+  "dir": "p016-suanfadaolun",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "托马斯·科尔曼等《算法导论》",
+  "author": "托马斯·科尔曼等",
+  "title": "算法导论",
+  "src": "托马斯·科尔曼等《算法导论》FY.md"
+ },
+ {
+  "idx": "p017",
+  "dir": "p017-rengongzhinengyizhongxiandaifangfa",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "斯图尔特·罗素、彼得·诺维格《人工智能：一种现代方法》",
+  "author": "斯图尔特·罗素、彼得·诺维格",
+  "title": "人工智能：一种现代方法",
+  "src": "斯图尔特·罗素、彼得·诺维格《人工智能：一种现代方法》SY.md"
+ },
+ {
+  "idx": "p018",
+  "dir": "p018-shixujichumoxingfangxiangjiexitimesfmchronosdeng",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "时序基础模型方向解析（TimesFM·Chronos等）",
+  "author": "（待补）",
+  "title": "时序基础模型方向解析（TimesFM·Chronos等）",
+  "src": "时序基础模型方向解析（TimesFM·Chronos等）.md"
+ },
+ {
+  "idx": "p019",
+  "dir": "p019-weishenmeguanyuyinguoguanxidexinkexue",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "朱迪亚·珀尔《为什么：关于因果关系的新科学》",
+  "author": "朱迪亚·珀尔",
+  "title": "为什么：关于因果关系的新科学",
+  "src": "朱迪亚·珀尔《为什么：关于因果关系的新科学》.md"
+ },
+ {
+  "idx": "p020",
+  "dir": "p020-yinguolun",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "朱迪亚·珀尔《因果论》",
+  "author": "朱迪亚·珀尔",
+  "title": "因果论",
+  "src": "朱迪亚·珀尔《因果论》SY.md"
+ },
+ {
+  "idx": "p021",
+  "dir": "p021-kexuezhilurenjiqiyuweilai",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "杨立昆《科学之路：人、机器与未来》",
+  "author": "杨立昆",
+  "title": "科学之路：人、机器与未来",
+  "src": "杨立昆《科学之路：人、机器与未来》SY.md"
+ },
+ {
+  "idx": "p022",
+  "dir": "p022-qianghuaxuexidaolundi2ban",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "理查德·萨顿、安德鲁·巴托《强化学习导论（第2版）》",
+  "author": "理查德·萨顿、安德鲁·巴托",
+  "title": "强化学习导论（第2版）",
+  "src": "理查德·萨顿、安德鲁·巴托《强化学习导论（第2版）》.md"
+ },
+ {
+  "idx": "p023",
+  "dir": "p023-jisuanjitixijiegoulianghuayanjiufangfa",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "约翰·轩尼诗、戴维·帕特森《计算机体系结构：量化研究方法》",
+  "author": "约翰·轩尼诗、戴维·帕特森",
+  "title": "计算机体系结构：量化研究方法",
+  "src": "约翰·轩尼诗、戴维·帕特森《计算机体系结构：量化研究方法》FY.md"
+ },
+ {
+  "idx": "p024",
+  "dir": "p024-jisuanjiqiyuzhineng",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "艾伦·麦席森·图灵《计算机器与智能》",
+  "author": "艾伦·麦席森·图灵",
+  "title": "计算机器与智能",
+  "src": "艾伦·麦席森·图灵《计算机器与智能》Y.md"
+ },
+ {
+  "idx": "p025",
+  "dir": "p025-lunkejisuanshu",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "艾伦·麦席森·图灵《论可计算数》",
+  "author": "艾伦·麦席森·图灵",
+  "title": "论可计算数",
+  "src": "艾伦·麦席森·图灵《论可计算数》SY.md"
+ },
+ {
+  "idx": "p026",
+  "dir": "p026-jisuanjiwangluozidingxiangxiafangfa",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "詹姆斯·库罗斯、基思·罗斯《计算机网络：自顶向下方法》",
+  "author": "詹姆斯·库罗斯、基思·罗斯",
+  "title": "计算机网络：自顶向下方法",
+  "src": "詹姆斯·库罗斯、基思·罗斯《计算机网络：自顶向下方法》FY.md"
+ },
+ {
+  "idx": "p027",
+  "dir": "p027-sanzhongmiaoshuyuyandemoxing",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "诺姆·乔姆斯基《三种描述语言的模型》",
+  "author": "诺姆·乔姆斯基",
+  "title": "三种描述语言的模型",
+  "src": "诺姆·乔姆斯基《三种描述语言的模型》SY.md"
+ },
+ {
+  "idx": "p028",
+  "dir": "p028-bianyiyuanli",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "阿尔弗雷德·艾霍等《编译原理》",
+  "author": "阿尔弗雷德·艾霍等",
+  "title": "编译原理",
+  "src": "阿尔弗雷德·艾霍等《编译原理》FY.md"
+ },
+ {
+  "idx": "p029",
+  "dir": "p029-shujumijixingyingyongxitongsheji",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "马丁·克莱普曼《数据密集型应用系统设计》",
+  "author": "马丁·克莱普曼",
+  "title": "数据密集型应用系统设计",
+  "src": "马丁·克莱普曼《数据密集型应用系统设计》SY.md"
+ },
+ {
+  "idx": "p030",
+  "dir": "p030-jisuanjijianshi",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "马丁·坎贝尔-凯利《计算机简史》",
+  "author": "马丁·坎贝尔-凯利",
+  "title": "计算机简史",
+  "src": "马丁·坎贝尔-凯利《计算机简史》J.md"
+ },
+ {
+  "idx": "p031",
+  "dir": "p031-xinzhishehui",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "马文·明斯基《心智社会》",
+  "author": "马文·明斯基",
+  "title": "心智社会",
+  "src": "马文·明斯基《心智社会》SY.md"
+ },
+ {
+  "idx": "p032",
+  "dir": "p032-qingganjiqi",
+  "volume": "计算机科学与软件工程卷",
+  "subject": "计算机科学与软件工程",
+  "label": "马文·明斯基《情感机器》",
+  "author": "马文·明斯基",
+  "title": "情感机器",
+  "src": "马文·明斯基《情感机器》SY.md"
+ },
+ {
+  "idx": "p033",
+  "dir": "p033-tongxindeshuxuelilun",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "克劳德·艾尔伍德·香农《通信的数学理论》",
+  "author": "克劳德·艾尔伍德·香农",
+  "title": "通信的数学理论",
+  "src": "克劳德·艾尔伍德·香农《通信的数学理论》@.md"
+ },
+ {
+  "idx": "p034",
+  "dir": "p034-xinxijiansuodaolun",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "克里斯托弗·曼宁、普拉巴卡尔·拉加万、辛里奇·许策《信息检索导论》",
+  "author": "克里斯托弗·曼宁、普拉巴卡尔·拉加万、辛里奇·许策",
+  "title": "信息检索导论",
+  "src": "克里斯托弗·曼宁、普拉巴卡尔·拉加万、辛里奇·许策《信息检索导论》FY.md"
+ },
+ {
+  "idx": "p035",
+  "dir": "p035-moshishibieyujiqixuexi",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "克里斯托弗·毕晓普《模式识别与机器学习》",
+  "author": "克里斯托弗·毕晓普",
+  "title": "模式识别与机器学习",
+  "src": "克里斯托弗·毕晓普《模式识别与机器学习》SY.md"
+ },
+ {
+  "idx": "p036",
+  "dir": "p036-xinhaoyuzaosheng",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "内特·西尔弗《信号与噪声》",
+  "author": "内特·西尔弗",
+  "title": "信号与噪声",
+  "src": "内特·西尔弗《信号与噪声》.md"
+ },
+ {
+  "idx": "p037",
+  "dir": "p037-xinxifeichangjianduandejieshao",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "卢西亚诺·弗洛里迪《信息：非常简短的介绍》",
+  "author": "卢西亚诺·弗洛里迪",
+  "title": "信息：非常简短的介绍",
+  "src": "卢西亚诺·弗洛里迪《信息：非常简短的介绍》SY.md"
+ },
+ {
+  "idx": "p038",
+  "dir": "p038-zaishenglilun",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "哈里·奈奎斯特《再生理论》",
+  "author": "哈里·奈奎斯特",
+  "title": "再生理论",
+  "src": "哈里·奈奎斯特《再生理论》Y.md"
+ },
+ {
+  "idx": "p039",
+  "dir": "p039-xinxiluntuiliyuxuexisuanfa",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "戴维·麦凯《信息论、推理与学习算法》",
+  "author": "戴维·麦凯",
+  "title": "信息论、推理与学习算法",
+  "src": "戴维·麦凯《信息论、推理与学习算法》SY.md"
+ },
+ {
+  "idx": "p040",
+  "dir": "p040-disifanshishujumijixingkexuefaxian",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "托尼·海、斯图尔特·坦斯利、克里斯汀·托尔（编）《第四范式：数据密集型科学发现》",
+  "author": "托尼·海、斯图尔特·坦斯利、克里斯汀·托尔（编）",
+  "title": "第四范式：数据密集型科学发现",
+  "src": "托尼·海、斯图尔特·坦斯利、克里斯汀·托尔（编）《第四范式：数据密集型科学发现》SY.md"
+ },
+ {
+  "idx": "p041",
+  "dir": "p041-xinxilunjichu",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "托马斯·科弗、乔伊·托马斯《信息论基础》",
+  "author": "托马斯·科弗、乔伊·托马斯",
+  "title": "信息论基础",
+  "src": "托马斯·科弗、乔伊·托马斯《信息论基础》LY.md"
+ },
+ {
+  "idx": "p042",
+  "dir": "p042-tongjixuewanquanjiaocheng",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "拉里·瓦瑟曼《统计学完全教程》",
+  "author": "拉里·瓦瑟曼",
+  "title": "统计学完全教程",
+  "src": "拉里·瓦瑟曼《统计学完全教程》LY.md"
+ },
+ {
+  "idx": "p043",
+  "dir": "p043-tongjixuexijichushujuwajuetuiduanyuyuce",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "特雷弗·哈斯蒂、罗伯特·蒂布希拉尼、杰罗姆·弗里德曼《统计学习基础：数据挖掘、推断与预测》",
+  "author": "特雷弗·哈斯蒂、罗伯特·蒂布希拉尼、杰罗姆·弗里德曼",
+  "title": "统计学习基础：数据挖掘、推断与预测",
+  "src": "特雷弗·哈斯蒂、罗伯特·蒂布希拉尼、杰罗姆·弗里德曼《统计学习基础：数据挖掘、推断与预测》SY.md"
+ },
+ {
+  "idx": "p044",
+  "dir": "p044-shujukexueyushangyejuece",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "福斯特·普罗沃斯特、汤姆·福塞特《数据科学与商业决策》",
+  "author": "福斯特·普罗沃斯特、汤姆·福塞特",
+  "title": "数据科学与商业决策",
+  "src": "福斯特·普罗沃斯特、汤姆·福塞特《数据科学与商业决策》FY.md"
+ },
+ {
+  "idx": "p045",
+  "dir": "p045-xinxijianshi",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "詹姆斯·格雷克《信息简史》",
+  "author": "詹姆斯·格雷克",
+  "title": "信息简史",
+  "src": "詹姆斯·格雷克《信息简史》SY.md"
+ },
+ {
+  "idx": "p046",
+  "dir": "p046-tongjixuexidaolun",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "詹姆斯等《统计学习导论》",
+  "author": "詹姆斯等",
+  "title": "统计学习导论",
+  "src": "詹姆斯等《统计学习导论》FY.md"
+ },
+ {
+  "idx": "p047",
+  "dir": "p047-shujuwajuegainianyujishu",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "韩家炜、米歇琳·坎伯、杰安·佩《数据挖掘：概念与技术》",
+  "author": "韩家炜、米歇琳·坎伯、杰安·佩",
+  "title": "数据挖掘：概念与技术",
+  "src": "韩家炜、米歇琳·坎伯、杰安·佩《数据挖掘：概念与技术》FY.md"
+ },
+ {
+  "idx": "p048",
+  "dir": "p048-makelidajisimjingsaixiliewenxianqun",
+  "volume": "信息科学与数据科学卷",
+  "subject": "信息科学与数据科学",
+  "label": "马克里达基斯 M 竞赛系列（文献群）",
+  "author": "（待补）",
+  "title": "马克里达基斯 M 竞赛系列（文献群）",
+  "src": "马克里达基斯 M 竞赛系列（文献群）.md"
+ }
+]
