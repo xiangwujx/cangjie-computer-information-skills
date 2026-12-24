@@ -35,8 +35,8 @@
 | 016 | 托马斯·科尔曼等《算法导论》 | 已蒸馏 8 张 | `books/p016-suanfadaolun/` |
 | 017 | 斯图尔特·罗素、彼得·诺维格《人工智能：一种现代方法》 | 已蒸馏 8 张 | `books/p017-rengongzhinengyizhongxiandaifangfa/` |
 | 018 | 时序基础模型方向解析（TimesFM·Chronos等） | 已蒸馏 8 张 | `books/p018-shixujichumoxingfangxiangjiexitimesfmchronosdeng/` |
-| 019 | 朱迪亚·珀尔《为什么：关于因果关系的新科学》 | 待蒸馏 | `books/p019-weishenmeguanyuyinguoguanxidexinkexue/` |
-| 020 | 朱迪亚·珀尔《因果论》 | 待蒸馏 | `books/p020-yinguolun/` |
+| 019 | 朱迪亚·珀尔《为什么：关于因果关系的新科学》 | 已蒸馏 8 张 | `books/p019-weishenmeguanyuyinguoguanxidexinkexue/` |
+| 020 | 朱迪亚·珀尔《因果论》 | 已蒸馏 8 张 | `books/p020-yinguolun/` |
 | 021 | 杨立昆《科学之路：人、机器与未来》 | 待蒸馏 | `books/p021-kexuezhilurenjiqiyuweilai/` |
 | 022 | 理查德·萨顿、安德鲁·巴托《强化学习导论（第2版）》 | 待蒸馏 | `books/p022-qianghuaxuexidaolundi2ban/` |
 | 023 | 约翰·轩尼诗、戴维·帕特森《计算机体系结构：量化研究方法》 | 待蒸馏 | `books/p023-jisuanjitixijiegoulianghuayanjiufangfa/` |
