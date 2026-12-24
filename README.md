@@ -31,8 +31,8 @@
 | 012 | 尼克·博斯特罗姆《超级智能》 | 已蒸馏 8 张 | `books/p012-chaojizhineng/` |
 | 013 | 布莱恩·克尼汉、丹尼斯·里奇《C程序设计语言》 | 已蒸馏 8 张 | `books/p013-cchengxushejiyuyan/` |
 | 014 | 戴密斯·哈萨比斯等《AlphaGo论文》 | 已蒸馏 8 张 | `books/p014-alphagolunwen/` |
-| 015 | 戴维·帕特森、约翰·轩尼诗《计算机组成与设计：硬件／软件接口》 | 待蒸馏 | `books/p015-jisuanjizuchengyushejiyingjianruanjianjiekou/` |
-| 016 | 托马斯·科尔曼等《算法导论》 | 待蒸馏 | `books/p016-suanfadaolun/` |
+| 015 | 戴维·帕特森、约翰·轩尼诗《计算机组成与设计：硬件／软件接口》 | 已蒸馏 8 张 | `books/p015-jisuanjizuchengyushejiyingjianruanjianjiekou/` |
+| 016 | 托马斯·科尔曼等《算法导论》 | 已蒸馏 8 张 | `books/p016-suanfadaolun/` |
 | 017 | 斯图尔特·罗素、彼得·诺维格《人工智能：一种现代方法》 | 待蒸馏 | `books/p017-rengongzhinengyizhongxiandaifangfa/` |
 | 018 | 时序基础模型方向解析（TimesFM·Chronos等） | 待蒸馏 | `books/p018-shixujichumoxingfangxiangjiexitimesfmchronosdeng/` |
 | 019 | 朱迪亚·珀尔《为什么：关于因果关系的新科学》 | 待蒸馏 | `books/p019-weishenmeguanyuyinguoguanxidexinkexue/` |
