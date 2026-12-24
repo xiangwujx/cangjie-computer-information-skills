@@ -33,8 +33,8 @@
 | 014 | 戴密斯·哈萨比斯等《AlphaGo论文》 | 已蒸馏 8 张 | `books/p014-alphagolunwen/` |
 | 015 | 戴维·帕特森、约翰·轩尼诗《计算机组成与设计：硬件／软件接口》 | 已蒸馏 8 张 | `books/p015-jisuanjizuchengyushejiyingjianruanjianjiekou/` |
 | 016 | 托马斯·科尔曼等《算法导论》 | 已蒸馏 8 张 | `books/p016-suanfadaolun/` |
-| 017 | 斯图尔特·罗素、彼得·诺维格《人工智能：一种现代方法》 | 待蒸馏 | `books/p017-rengongzhinengyizhongxiandaifangfa/` |
-| 018 | 时序基础模型方向解析（TimesFM·Chronos等） | 待蒸馏 | `books/p018-shixujichumoxingfangxiangjiexitimesfmchronosdeng/` |
+| 017 | 斯图尔特·罗素、彼得·诺维格《人工智能：一种现代方法》 | 已蒸馏 8 张 | `books/p017-rengongzhinengyizhongxiandaifangfa/` |
+| 018 | 时序基础模型方向解析（TimesFM·Chronos等） | 已蒸馏 8 张 | `books/p018-shixujichumoxingfangxiangjiexitimesfmchronosdeng/` |
 | 019 | 朱迪亚·珀尔《为什么：关于因果关系的新科学》 | 待蒸馏 | `books/p019-weishenmeguanyuyinguoguanxidexinkexue/` |
 | 020 | 朱迪亚·珀尔《因果论》 | 待蒸馏 | `books/p020-yinguolun/` |
 | 021 | 杨立昆《科学之路：人、机器与未来》 | 待蒸馏 | `books/p021-kexuezhilurenjiqiyuweilai/` |
