@@ -66,8 +66,8 @@
 | 040 | 托尼·海、斯图尔特·坦斯利、克里斯汀·托尔（编）《第四范式：数据密集型科学发现》 | 已蒸馏 8 张 | `books/p040-disifanshishujumijixingkexuefaxian/` |
 | 041 | 托马斯·科弗、乔伊·托马斯《信息论基础》 | 已蒸馏 8 张 | `books/p041-xinxilunjichu/` |
 | 042 | 拉里·瓦瑟曼《统计学完全教程》 | 已蒸馏 8 张 | `books/p042-tongjixuewanquanjiaocheng/` |
-| 043 | 特雷弗·哈斯蒂、罗伯特·蒂布希拉尼、杰罗姆·弗里德曼《统计学习基础：数据挖掘、推断与预测》 | 待蒸馏 | `books/p043-tongjixuexijichushujuwajuetuiduanyuyuce/` |
-| 044 | 福斯特·普罗沃斯特、汤姆·福塞特《数据科学与商业决策》 | 待蒸馏 | `books/p044-shujukexueyushangyejuece/` |
+| 043 | 特雷弗·哈斯蒂、罗伯特·蒂布希拉尼、杰罗姆·弗里德曼《统计学习基础：数据挖掘、推断与预测》 | 已蒸馏 8 张 | `books/p043-tongjixuexijichushujuwajuetuiduanyuyuce/` |
+| 044 | 福斯特·普罗沃斯特、汤姆·福塞特《数据科学与商业决策》 | 已蒸馏 8 张 | `books/p044-shujukexueyushangyejuece/` |
 | 045 | 詹姆斯·格雷克《信息简史》 | 待蒸馏 | `books/p045-xinxijianshi/` |
 | 046 | 詹姆斯等《统计学习导论》 | 待蒸馏 | `books/p046-tongjixuexidaolun/` |
 | 047 | 韩家炜、米歇琳·坎伯、杰安·佩《数据挖掘：概念与技术》 | 待蒸馏 | `books/p047-shujuwajuegainianyujishu/` |
