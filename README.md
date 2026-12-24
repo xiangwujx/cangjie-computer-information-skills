@@ -62,8 +62,8 @@
 | 036 | 内特·西尔弗《信号与噪声》 | 已蒸馏 8 张 | `books/p036-xinhaoyuzaosheng/` |
 | 037 | 卢西亚诺·弗洛里迪《信息：非常简短的介绍》 | 已蒸馏 8 张 | `books/p037-xinxifeichangjianduandejieshao/` |
 | 038 | 哈里·奈奎斯特《再生理论》 | 已蒸馏 8 张 | `books/p038-zaishenglilun/` |
-| 039 | 戴维·麦凯《信息论、推理与学习算法》 | 待蒸馏 | `books/p039-xinxiluntuiliyuxuexisuanfa/` |
-| 040 | 托尼·海、斯图尔特·坦斯利、克里斯汀·托尔（编）《第四范式：数据密集型科学发现》 | 待蒸馏 | `books/p040-disifanshishujumijixingkexuefaxian/` |
+| 039 | 戴维·麦凯《信息论、推理与学习算法》 | 已蒸馏 8 张 | `books/p039-xinxiluntuiliyuxuexisuanfa/` |
+| 040 | 托尼·海、斯图尔特·坦斯利、克里斯汀·托尔（编）《第四范式：数据密集型科学发现》 | 已蒸馏 8 张 | `books/p040-disifanshishujumijixingkexuefaxian/` |
 | 041 | 托马斯·科弗、乔伊·托马斯《信息论基础》 | 待蒸馏 | `books/p041-xinxilunjichu/` |
 | 042 | 拉里·瓦瑟曼《统计学完全教程》 | 待蒸馏 | `books/p042-tongjixuewanquanjiaocheng/` |
 | 043 | 特雷弗·哈斯蒂、罗伯特·蒂布希拉尼、杰罗姆·弗里德曼《统计学习基础：数据挖掘、推断与预测》 | 待蒸馏 | `books/p043-tongjixuexijichushujuwajuetuiduanyuyuce/` |
