@@ -70,6 +70,6 @@
 | 044 | 福斯特·普罗沃斯特、汤姆·福塞特《数据科学与商业决策》 | 已蒸馏 8 张 | `books/p044-shujukexueyushangyejuece/` |
 | 045 | 詹姆斯·格雷克《信息简史》 | 已蒸馏 8 张 | `books/p045-xinxijianshi/` |
 | 046 | 詹姆斯等《统计学习导论》 | 待蒸馏 | `books/p046-tongjixuexidaolun/` |
-| 047 | 韩家炜、米歇琳·坎伯、杰安·佩《数据挖掘：概念与技术》 | 待蒸馏 | `books/p047-shujuwajuegainianyujishu/` |
-| 048 | 马克里达基斯 M 竞赛系列（文献群） | 待蒸馏 | `books/p048-makelidajisimjingsaixiliewenxianqun/` |
+| 047 | 韩家炜、米歇琳·坎伯、杰安·佩《数据挖掘：概念与技术》 | 已蒸馏 8 张 | `books/p047-shujuwajuegainianyujishu/` |
+| 048 | 马克里达基斯 M 竞赛系列（文献群） | 已蒸馏 8 张 | `books/p048-makelidajisimjingsaixiliewenxianqun/` |
 
