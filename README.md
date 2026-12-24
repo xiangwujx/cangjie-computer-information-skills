@@ -27,8 +27,8 @@
 | 008 | 哈罗德·艾布尔森等《计算机程序的构造和解释》 | 已蒸馏 8 张 | `books/p008-jisuanjichengxudegouzaohejieshi/` |
 | 009 | 埃里希·伽马等《设计模式：可复用面向对象软件的基础》 | 已蒸馏 8 张 | `books/p009-shejimoshikefuyongmianxiangduixiangruanjiandejichu/` |
 | 010 | 安德鲁·塔嫩鲍姆、赫伯特·博斯《现代操作系统》 | 已蒸馏 8 张 | `books/p010-xiandaicaozuoxitong/` |
-| 011 | 安德鲁·塔嫩鲍姆、马尔滕·范·斯蒂恩《分布式系统：原理与范式》 | 待蒸馏 | `books/p011-fenbushixitongyuanliyufanshi/` |
-| 012 | 尼克·博斯特罗姆《超级智能》 | 待蒸馏 | `books/p012-chaojizhineng/` |
+| 011 | 安德鲁·塔嫩鲍姆、马尔滕·范·斯蒂恩《分布式系统：原理与范式》 | 已蒸馏 8 张 | `books/p011-fenbushixitongyuanliyufanshi/` |
+| 012 | 尼克·博斯特罗姆《超级智能》 | 已蒸馏 8 张 | `books/p012-chaojizhineng/` |
 | 013 | 布莱恩·克尼汉、丹尼斯·里奇《C程序设计语言》 | 待蒸馏 | `books/p013-cchengxushejiyuyan/` |
 | 014 | 戴密斯·哈萨比斯等《AlphaGo论文》 | 待蒸馏 | `books/p014-alphagolunwen/` |
 | 015 | 戴维·帕特森、约翰·轩尼诗《计算机组成与设计：硬件／软件接口》 | 待蒸馏 | `books/p015-jisuanjizuchengyushejiyingjianruanjianjiekou/` |
